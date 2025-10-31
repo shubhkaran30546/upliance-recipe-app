@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useDispatch } from 'react-redux';
 import { addRecipe } from '../features/recipes/recipesSlice';
 import { Recipe, Ingredient, RecipeStep, Difficulty } from '../types/recipe';
-import { TextField, Button, MenuItem, Typography, Divider } from '@mui/material';
+import { TextField, Button, MenuItem, Typography, Divider, Box } from '@mui/material';
 import RecipeForm from '../components/RecipeForm';
 import { showSnackbar } from '../features/snackbar/snackbarSlice';
 
@@ -45,6 +45,7 @@ export default function CreateRecipe() {
 
   return (
     <div>
+      <Box sx={{ pb: 10 }}> {/* ✅ Add bottom spacing */}
       <Typography variant="h4" sx={{ mb: 2 }}>Create Recipe</Typography>
 
       <TextField
@@ -84,6 +85,7 @@ export default function CreateRecipe() {
       >
         Save Recipe
       </Button>
+      </Box>
     </div>
   );
 }
