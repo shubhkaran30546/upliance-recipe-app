@@ -1,0 +1,128 @@
+.recipes-container {
+    padding: 20px;
+  }
+
+  
+  .recipe-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .filter-section {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+  margin-bottom: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .filter-dropdown {
+    width: 200px;
+  }
+  
+  .recipes-grid {
+    display: grid;
+    gap: 30px;
+    justify-content: center;
+  }
+  
+  /* Responsive grid columns */
+  @media (max-width: 600px) {
+    .recipes-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (min-width: 601px) and (max-width: 900px) {
+    .recipes-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (min-width: 901px) {
+    .recipes-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .recipe-card {
+    position: relative;
+    display: flex;
+    flex-direction: column; /* vertical layout */
+    width: 100%;
+    max-width: 350px;
+    padding: 15px 10px;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+
+    outline: 2px solid transparent;
+  outline-offset: 0;
+  }
+  .recipe-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+  }
+  .content-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .css-1mfsd6e-MuiChip-root{
+    font-size: small;
+  }
+  
+  .recipe-chip {
+    border-radius: 12px;
+    height: 22px;
+  }
+  .css-y232lc-MuiChip-root{
+    display: block;
+  }
+  
+  .favorite-btn {
+    position:fixed;
+    top: 0;
+    right: 8px;
+  }
+  .favorite-btn:hover{
+    background-color: black;
+  }
+  
+  .card-content {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  
+  .no-result-msg {
+    margin-top: 25px;
+    text-align: center;
+  }
+  .recipes-title {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+  .favorite-btn.MuiIconButton-root {
+    background-color: transparent !important;
+  }
+  
+  .favorite-btn.MuiIconButton-root:hover {
+    background-color: transparent !important;
+  }
+  
+  .favorite-btn .MuiTouchRipple-root {
+    display: none !important;
+  }
+  

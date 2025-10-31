@@ -1,46 +1,44 @@
-# Getting Started with Create React App
+# 🍽️ Upliance Recipe App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive recipe management and cooking assistant application built using **React**, **Redux Toolkit**, and **Material-UI**.  
+Users can create recipes, add step-wise instructions/cooking settings, mark favorites, and follow a real-time guided cooking experience.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+✅ Create, edit, and manage recipes  
+✅ Add ingredients + step-wise cooking/config instructions  
+✅ Filter recipes by difficulty  
+✅ Sort recipes by total cooking time  
+✅ Mark / unmark favorites  
+✅ Fully responsive UI for mobile & desktop  
+✅ Guided cooking mode with:
+- Progress tracking
+- Circular + linear timers
+- Auto-advance step on completion
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+✅ Mini Player — continue cooking from anywhere  
+✅ Session persists while navigating inside app  
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Category | Stack |
+|---------|-------|
+| Frontend | React 18 (TypeScript) |
+| State Management | Redux Toolkit |
+| UI Library | Material-UI (MUI v5) |
+| Components | MUI Icons |
+| Routing | React Router v6 |
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📦 Project Setup
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Run these commands inside project folder 👇
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm install
+npm start
